@@ -81,9 +81,6 @@ I also practised:
 - PostgreSQL
 - pgAdmin
 
-## Screenshot
-
-[My First SQL Practice](images/sql-sales-table.png)
 
 ## Key Takeaway
 
