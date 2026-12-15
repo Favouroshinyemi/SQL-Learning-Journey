@@ -83,7 +83,7 @@ I also practised:
 
 ## Screenshot
 
-![My first SQL practice in PostgreSQL](Week%2010/Images.png)
+[My First SQL Practice](images/sql-sales-table.png)
 
 ## Key Takeaway
 
