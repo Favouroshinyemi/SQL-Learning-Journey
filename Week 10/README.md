@@ -69,6 +69,7 @@ I also practised:
 - Inserting sales records into the table.
 - Retrieving records using SELECT.
 
+
 ### SQL Commands Practised
 
 **CREATE TABLE:** Used to create the Sales table.
